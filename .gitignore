@@ -1,0 +1,6 @@
+credentials/
+.env
+*.key
+jobs/
+output/
+__pycache__/
